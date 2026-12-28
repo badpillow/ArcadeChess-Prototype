@@ -438,7 +438,7 @@ button.practice-active {
   aspect-ratio: 1 / 1;
   margin-inline: auto;
   border-radius: 10px;
-  overflow: visible;
+  overflow: hidden;
   border: 2px solid var(--panel-border);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
   flex-shrink: 0;
