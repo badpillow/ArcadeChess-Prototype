@@ -20,7 +20,7 @@
   function getChainBadge(chainPoints) {
     if (chainPoints >= 9) return "brilliant";
     if (chainPoints >= 5) return "great";
-    if (chainPoints >= 2) return "good";
+    if (chainPoints >= 1) return "good";
     return null;
   }
 
