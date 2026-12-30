@@ -32,9 +32,9 @@
   };
 
   const POWERUP_TIERS = {
-    good:      { rank: 1, morphType: "B", mult: 2, durationMs: 5000 },
-    great:     { rank: 2, morphType: "R", mult: 2, durationMs: 7000 },
-    brilliant: { rank: 3, morphType: "Q", mult: 2, durationMs: 10000 }
+    good:      { rank: 1, morphType: "B", mult: 2, durationMs: 4000 },
+    great:     { rank: 2, morphType: "R", mult: 2, durationMs: 6000 },
+    brilliant: { rank: 3, morphType: "Q", mult: 2, durationMs: 8000 }
   };
 
   function getPieceCapForType(st, type) {
